@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join | Skates Academy</title>
+    <link rel="icon" href="logo/logo.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-slides"><span></span><span></span><span></span></div>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            <img src="logo/logo.jpg" alt="Skates Academy Logo">
+            <span class="logo-text">SKATES <strong>ACADEMY</strong></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open menu" onclick="document.body.classList.toggle('menu-open')">☰</button>
+
+        <div class="nav-overlay" onclick="document.body.classList.remove('menu-open')"></div><nav class="navbar" onclick="this.classList.remove('open')">
+            <a href="index.html">Home</a>
+            <a href="index.html#activities">Activities</a>
+            <a href="videos.html">Videos</a>
+            <a href="index.html#about">About</a>
+            <a href="join.html" class="active">Join</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="join" id="join">
+            <div class="section-heading">
+                <p class="section-tag">JOIN THE ACADEMY</p>
+                <h2>REGISTER YOUR <span>CHILD.</span></h2>
+                <p>Fill in the form and we will contact you with session details.</p>
+            </div>
+
+            <form class="join-form" name="registration" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+                <input type="hidden" name="form-name" value="registration">
+                <p class="hidden-field">
+                    <label>Do not fill this in: <input name="bot-field"></label>
+                </p>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="child-name">Child's full name</label>
+                        <input type="text" id="child-name" name="child-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="child-age">Child's age</label>
+                        <input type="number" id="child-age" name="child-age" min="3" max="35" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="parent-name">Parent / guardian full name</label>
+                    <input type="text" id="parent-name" name="parent-name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone / WhatsApp number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="07XX XXX XXX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email (optional)</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="school">School / Institution Or Estate (optional)</label>
+                    <input type="text" id="school" name="school-or-area">
+                </div>
+
+                <fieldset class="form-group choices">
+                    <legend>Which activities? (tick one, two or all)</legend>
+                    <label class="choice"><input type="checkbox" name="activities" value="Skating"> 🛼 Skating</label>
+                    <label class="choice"><input type="checkbox" name="activities" value="Boxing"> 🥊 Boxing</label>
+                    <label class="choice"><input type="checkbox" name="activities" value="Modern Dance"> 💃 Modern Dance</label>
+                </fieldset>
+
+                <label class="consent">
+                    <input type="checkbox" name="consent" required>
+                    I am the parent or guardian and I agree to be contacted by Skates Academy.
+                </label>
+
+                <button type="submit" class="btn form-btn">SUBMIT REGISTRATION</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>©2026 Skates Academy. All rights reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/254745130292" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">🤙</a>
+
+</body>
+</html>

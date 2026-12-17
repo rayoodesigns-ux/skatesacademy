@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos | Skates Academy</title>
+    <link rel="icon" href="logo/logo.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-slides"><span></span><span></span><span></span></div>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            <img src="logo/logo.jpg" alt="Skates Academy Logo">
+            <span class="logo-text">SKATES <strong>ACADEMY</strong></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open menu" onclick="document.body.classList.toggle('menu-open')">☰</button>
+
+        <div class="nav-overlay" onclick="document.body.classList.remove('menu-open')"></div><nav class="navbar" onclick="this.classList.remove('open')">
+            <a href="index.html">Home</a>
+            <a href="index.html#activities">Activities</a>
+            <a href="videos.html" class="active">Videos</a>
+            <a href="index.html#about">About</a>
+            <a href="join.html">Join</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+    </div>
+
+            <div class="page-cta">
+                <a href="join.html" class="btn">REGISTER YOUR CHILD</a>
+            </div>
+
+    <main>
+        
+        <section class="videos" id="videos">
+            <div class="section-heading">
+                <p class="section-tag">SEE US IN ACTION</p>
+                <h2>OUR <span>MOMENTS.</span></h2>
+                <p>Real learners. Real progress. Watch the academy in motion.</p>
+            </div>
+                        <div class="video-filters">
+                <button class="filter-btn active" onclick="filterVideos('all', this)">ALL</button>
+                <button class="filter-btn" onclick="filterVideos('skating', this)">⛸ SKATING</button>
+                <button class="filter-btn" onclick="filterVideos('boxing', this)">🥊 BOXING</button>
+                <button class="filter-btn" onclick="filterVideos('dance', this)">💃 DANCE</button>
+            </div>
+
+            <div class="videos-grid">
+               
+
+                <article class="video-card" data-category="skating">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/skating2.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                         <h3>First Wheels</h3>
+                         <p>Learners taking their first confident glides.</p>
+                    </div>
+                    
+                </article>
+                <article class="video-card" data-category="skating">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/skating1.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Balance Basics</h3>
+                     <p>Building steady balance, one push at a time.</p>
+                    </div>
+                </article>
+                <article class="video-card" data-category="skating">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/skating3.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Cone weaving</h3>
+                        <p>Control and coordination on wheels.</p>
+                    </div>
+                </article>
+                <article class="video-card" data-category="skating">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/skating4.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>New Moves</h3>
+                      <p>Learners trying new skills with confidence.</p>
+                    </div>
+                </article>
+                <article class="video-card" data-category="skating">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/skating5.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Squad Session</h3>
+                    <p>The whole crew rolling together.</p>
+                    </div>
+                </article>
+                <article class="video-card" data-category="skating">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/skating6.mp4#t=0.5" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Skating</h3>
+                        <p>Learners building balance and confidence on wheels.</p>
+                    </div>
+                </article>
+                <article class="video-card" data-category="skating">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/skating7.mp4#t=0.5" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>New Moves</h3>
+                        <p>Learners trying new skills with confidence.</p>
+                    </div>
+                </article>
+            
+
+                <article class="video-card boxing-video" data-category="boxing">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/boxing5.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Boxing</h3>
+                        <p>Discipline, fitness and focus in every session.</p>
+                    </div>
+                </article>
+                <article class="video-card boxing-video" data-category="boxing">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/boxing2.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                         <h3>Footwork Drills</h3>
+                       <p>Balance and movement, step by step.</p>
+                    </div>
+                </article>
+                <article class="video-card boxing-video" data-category="boxing">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/boxing3.MP4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Pad Work</h3>
+                       <p>Sharp punches and focus with the coach.</p>
+                    </div>
+                </article>
+                <article class="video-card boxing-video" data-category="boxing">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/boxing1.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Field Training</h3>
+                      <p>Great training needs no fancy gym.</p>
+                    </div>
+                </article>
+                <article class="video-card boxing-video" data-category="boxing">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/boxing4.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Bag Work</h3>
+                     <p>Power, fitness and discipline on the bag.</p>
+                    </div>
+                </article>
+                
+
+
+                <article class="video-card dance-video" data-category="dance">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/dancing1.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                       <h3>Warm-Up Groove</h3>
+                         <p>Getting the body and the rhythm ready.</p>
+                    </div>
+                </article>
+                <article class="video-card dance-video" data-category="dance">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/dancing2.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Modern Dance</h3>
+                        <p>Rhythm, creativity and self-expression.</p>
+                    </div>
+                </article>
+                <article class="video-card dance-video" data-category="dance">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/dancing3.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>Freestyle Time</h3>
+                       <p>Creativity and self-expression, unlocked.</p>
+                    </div>
+                </article>
+                <article class="video-card dance-video" data-category="dance">
+                    <video controls playsinline preload="metadata">
+                        <source src="videos/dancing4.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                       <h3>Choreography Class</h3>
+                       <p>Learning new routines count by count.</p>
+                    </div>
+                </article>
+
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>©2026 Skates Academy. All rights reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/254745130292" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">🤙</a>
+    <script>
+    function filterVideos(category, btn){
+        document.querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('active'); });
+        btn.classList.add('active');
+        document.querySelectorAll('.video-card').forEach(function(card){
+            var show = category === 'all' || card.dataset.category === category;
+            card.style.display = show ? '' : 'none';
+            if (!show) { card.querySelector('video').pause(); }
+        });
+    }
+    </script>
+        <script>
+    document.addEventListener('play', function (e) {
+        if (e.target.tagName !== 'VIDEO') return;
+        document.querySelectorAll('video').forEach(function (v) {
+            if (v !== e.target) {
+                v.pause();
+                v.muted = true;
+            }
+        });
+    }, true);
+    </script>
+</body>
+</html>
